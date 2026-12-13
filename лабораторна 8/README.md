@@ -1,4 +1,4 @@
-# Лабораторна робота №8. Discrete Log Problem
+# Лаб.8 - Discrete Log Problem
 
 Задача з CodinGame: [Discrete Log Problem](https://www.codingame.com/training/hard/discrete-log-problem)
 (Hard) — атака на відкритий ключ ElGamal через обчислення **дискретного логарифма**.
