@@ -1,4 +1,4 @@
-# Лабораторна робота №4. Hacking at RobberCity
+# Лаб.4 - Hacking at RobberCity
 
 Задача з CodinGame: [Hacking at RobberCity](https://www.codingame.com/training/medium/hacking-at-robbercity)
 (Medium) — злам не алгоритму шифрування, а **протоколу**, який його використовує.
