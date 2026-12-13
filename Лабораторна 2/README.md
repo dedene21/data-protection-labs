@@ -1,4 +1,4 @@
-# Лабораторна робота №2. Encryption/Decryption of Enigma Machine
+# Лаб.2 - Enigma Machine
 
 Задача з CodinGame: [Encryption/Decryption of Enigma Machine](https://www.codingame.com/training/easy/encryptiondecryption-of-enigma-machine)
 (Easy). Розв'язок прийнято з результатом **100 %** (6/6 тестів).
