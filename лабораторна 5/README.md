@@ -1,4 +1,4 @@
-# Лабораторна робота №5. Crack the PIN (brute force + MD5)
+# Лаб.5 - Crack the PIN
 
 Задача з Codewars: [Crack the PIN](https://www.codewars.com/kata/5efae11e2d12df00331f91a6)
 (6 kyu). Дано MD5-хеш 5-значного цифрового PIN — відновити PIN **повним перебором**.
