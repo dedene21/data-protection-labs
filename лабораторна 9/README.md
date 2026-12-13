@@ -1,4 +1,4 @@
-# Лабораторна робота №9. AES у режимі CTR (Counter)
+# Лаб.9 - Advanced Encryption Standard (AES)
 
 Реалізація зашифрування і розшифрування AES у режимі **CTR** на C#.
 
