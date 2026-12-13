@@ -1,4 +1,4 @@
-# Лабораторна робота №3. Frequency-Based Decryption
+# Лаб.3 - Frequency-Based Decryption
 
 Задача з CodinGame: [Frequency-Based Decryption](https://www.codingame.com/training/medium/frequency-based-decryption)
 (Medium) — зламати шифр зсуву (Цезаря), **не знаючи ключа**.
