@@ -1,4 +1,4 @@
-# Лабораторна робота №7. Decode the QR-Code
+# Лаб.7 - Decode the QR-Code
 
 Задача з Codewars: [Decode the QR-Code](https://www.codewars.com/kata/5ef9c85dc41b4e000f9a645f)
 (6 kyu) — прочитати текст із QR-коду.
